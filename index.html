@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dale Neal - Tech Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom scrollbar for a "tech" feel */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155; 
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569; 
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-300 font-sans antialiased selection:bg-cyan-500 selection:text-slate-900">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo / Name -->
+                <div class="text-xl font-bold text-white tracking-tight flex items-center gap-2">
+                    <span class="text-cyan-400 font-mono">&lt;</span>Dale Neal<span class="text-cyan-400 font-mono">/&gt;</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#about" class="hover:text-cyan-400 transition-colors">About</a>
+                    <a href="#experience" class="hover:text-cyan-400 transition-colors">Experience</a>
+                    <a href="#resume" class="hover:text-cyan-400 transition-colors">Stack</a>
+                    <a href="#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="about" class="pt-24 pb-20 relative overflow-hidden">
+        <!-- Background decorative glow -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-cyan-500/10 rounded-full blur-3xl -z-10"></div>
+
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            
+            <!-- IMAGE -->
+            <div class="relative w-40 h-40 mx-auto mb-8 group">
+                <div class="absolute inset-0 bg-cyan-500 rounded-full blur opacity-40 group-hover:opacity-60 transition duration-500"></div>
+                <img 
+                    src="https://api.dicebear.com/7.x/avataaars/svg?seed=Dale&backgroundColor=0f172a" 
+                    alt="Dale Neal" 
+                    class="relative rounded-full w-full h-full object-cover border-2 border-slate-700 bg-slate-900"
+                >
+            </div>
+
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 tracking-tight">
+                Building <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">Digital Solutions</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+                <!-- Short Bio -->
+                Hello, I'm <strong class="text-white">Dale Neal</strong>. A technical professional focused on creating efficient systems and innovative user experiences.
+                (Edit this to describe your specific tech focus!)
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-cyan-600 text-white px-8 py-3 rounded-md font-semibold hover:bg-cyan-500 transition shadow-[0_0_20px_rgba(8,145,178,0.3)]">
+                    Contact Me
+                </a>
+                <a href="#experience" class="px-8 py-3 rounded-md font-semibold text-slate-300 border border-slate-700 hover:border-cyan-400 hover:text-white transition bg-slate-900/50">
+                    View Work
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="py-20 bg-slate-900 border-y border-slate-800">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="flex items-center gap-4 mb-12">
+                <div class="h-px bg-slate-700 flex-1"></div>
+                <h2 class="text-2xl font-bold text-white uppercase tracking-widest">Experience</h2>
+                <div class="h-px bg-slate-700 flex-1"></div>
+            </div>
+            
+            <div class="space-y-6">
+                <!-- Job 1 -->
+                <div class="bg-slate-950 p-8 rounded-lg border border-slate-800 hover:border-cyan-500/50 transition group">
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-6">
+                        <div>
+                            <h3 class="text-xl font-bold text-white group-hover:text-cyan-400 transition">Senior Developer / Engineer</h3>
+                            <p class="text-slate-400">Tech Company Inc.</p>
+                        </div>
+                        <span class="font-mono text-xs text-cyan-400 bg-cyan-950/30 px-3 py-1 rounded border border-cyan-900/50 mt-2 md:mt-0">
+                            2021 - Present
+                        </span>
+                    </div>
+                    <p class="text-slate-400 mb-6 leading-relaxed">
+                        Spearheaded the development of core infrastructure. Optimized system performance and led a team of junior developers.
+                    </p>
+                    <!-- Tech Stack Used Tags -->
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs font-mono text-slate-500">Stack:</span>
+                        <span class="text-xs font-medium text-slate-300 bg-slate-800 px-2 py-1 rounded">React</span>
+                        <span class="text-xs font-medium text-slate-300 bg-slate-800 px-2 py-1 rounded">Node.js</span>
+                        <span class="text-xs font-medium text-slate-300 bg-slate-800 px-2 py-1 rounded">AWS</span>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="bg-slate-950 p-8 rounded-lg border border-slate-800 hover:border-cyan-500/50 transition group">
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-6">
+                        <div>
+                            <h3 class="text-xl font-bold text-white group-hover:text-cyan-400 transition">Junior Developer</h3>
+                            <p class="text-slate-400">StartUp LLC</p>
+                        </div>
+                        <span class="font-mono text-xs text-cyan-400 bg-cyan-950/30 px-3 py-1 rounded border border-cyan-900/50 mt-2 md:mt-0">
+                            2018 - 2021
+                        </span>
+                    </div>
+                    <p class="text-slate-400 mb-6 leading-relaxed">
+                        Collaborated with cross-functional teams to deliver web applications. Maintained legacy codebase and implemented new features.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS & EDUCATION SECTION -->
+    <section id="resume" class="py-20 bg-slate-950">
+        <div class="max-w-5xl mx-auto px-4">
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                
+                <!-- Education Column -->
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-8 flex items-center">
+                        <i data-lucide="book-open" class="text-cyan-400 w-5 h-5 mr-3"></i>
+                        Education
+                    </h3>
+                    
+                    <div class="relative border-l border-slate-800 ml-3 space-y-10 pl-8 py-2">
+                        <!-- Edu Item -->
+                        <div class="relative">
+                            <!-- Dot -->
+                            <span class="absolute -left-[37px] top-1.5 w-3 h-3 rounded-full bg-slate-950 border-2 border-cyan-500"></span>
+                            
+                            <h4 class="text-lg font-bold text-white">B.S. Computer Science</h4>
+                            <p class="text-slate-400">University of Technology</p>
+                            <p class="text-sm font-mono text-slate-500 mt-1">2014 - 2018</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-12">
+                         <button onclick="alert('In a real website, this would download your PDF resume!')" class="group flex items-center gap-3 text-white border border-slate-700 px-6 py-3 rounded-md hover:border-cyan-500 hover:bg-slate-900 transition">
+                            <i data-lucide="download" class="w-4 h-4 text-cyan-400 group-hover:translate-y-1 transition-transform"></i>
+                            <span>Download Full Resume</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Skills Column -->
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-8 flex items-center">
+                        <i data-lucide="terminal" class="text-cyan-400 w-5 h-5 mr-3"></i>
+                        Technical Skills
+                    </h3>
+
+                    <div class="bg-slate-900/50 p-6 rounded-lg border border-slate-800">
+                        <div class="mb-4">
+                            <p class="text-sm font-mono text-slate-500 mb-3">Languages & Tools</p>
+                            <div class="flex flex-wrap gap-2">
+                                <!-- Tech Tags -->
+                                <span class="px-3 py-1.5 bg-slate-800 text-cyan-200 text-sm font-medium rounded border border-slate-700">Python</span>
+                                <span class="px-3 py-1.5 bg-slate-800 text-cyan-200 text-sm font-medium rounded border border-slate-700">JavaScript</span>
+                                <span class="px-3 py-1.5 bg-slate-800 text-cyan-200 text-sm font-medium rounded border border-slate-700">HTML/CSS</span>
+                                <span class="px-3 py-1.5 bg-slate-800 text-cyan-200 text-sm font-medium rounded border border-slate-700">SQL</span>
+                                <span class="px-3 py-1.5 bg-slate-800 text-cyan-200 text-sm font-medium rounded border border-slate-700">Git</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="text-sm font-mono text-slate-500 mb-3 mt-6">Soft Skills</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1.5 bg-slate-950 text-slate-400 text-sm rounded border border-slate-800">Problem Solving</span>
+                                <span class="px-3 py-1.5 bg-slate-950 text-slate-400 text-sm rounded border border-slate-800">Agile</span>
+                                <span class="px-3 py-1.5 bg-slate-950 text-slate-400 text-sm rounded border border-slate-800">Communication</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-3xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-white mb-6">Let's Connect</h2>
+            <p class="text-slate-400 mb-10">
+                Interested in working together? I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
+            </p>
+            
+            <div class="grid sm:grid-cols-2 gap-4 max-w-lg mx-auto">
+                <a href="mailto:dale@example.com" class="flex items-center justify-center gap-3 bg-slate-800 text-white px-6 py-4 rounded-lg hover:bg-slate-700 hover:text-cyan-400 transition border border-slate-700 group">
+                    <i data-lucide="mail" class="w-5 h-5 text-slate-500 group-hover:text-cyan-400 transition"></i>
+                    dale@example.com
+                </a>
+                <a href="#" class="flex items-center justify-center gap-3 bg-slate-800 text-white px-6 py-4 rounded-lg hover:bg-slate-700 hover:text-cyan-400 transition border border-slate-700 group">
+                    <i data-lucide="linkedin" class="w-5 h-5 text-slate-500 group-hover:text-cyan-400 transition"></i>
+                    LinkedIn Profile
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-600 py-8 text-center border-t border-slate-900 text-sm">
+        <p>&copy; 2024 Dale Neal. Built with HTML & Tailwind.</p>
+    </footer>
+
+    <!-- Initialize Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
